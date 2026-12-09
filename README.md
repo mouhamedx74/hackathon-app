@@ -15,6 +15,8 @@ Ce dépôt contient l'environnement de développement commun (API, front, base P
 | Gianni Vecchio | Product : entretiens, parcours utilisateur, cadrage du MVP     | @giannivecchio2906 |
 | Mouhamed Sow   | Data / IA : sources de données, score, service RAG             | @mouhamedx74       |
 | Franck Mboutou | Data / IA : sources de données, score, service RAG             | @FranckRuissel     |
+| Borel Kengni   | Data / IA : sources de données, score, service RAG             | @leborelien        |
+
 
 ## Stack
 
